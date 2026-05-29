@@ -1,0 +1,15 @@
+# Source documents
+MOORA_Perhitungan.docx
+Tabel Kriteria.xlsx
+
+# Extractions & spec (dev reference only)
+extraction_excel_kriteria.txt
+extraction_docx_moora.txt
+SHARED_SPEC.md
+verify_moora.py
+extracted_images/
+
+# System
+.DS_Store
+Thumbs.db
+desktop.ini

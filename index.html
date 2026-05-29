@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Sistem Pendukung Keputusan untuk pemilihan mesin industri terbaik menggunakan metode MOORA (Multi-Objective Optimization on the basis of Ratio Analysis)">
+    <title>SPK MOORA — Pemilihan Mesin Industri</title>
+    <link rel="stylesheet" href="css/design-system.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/pages.css">
+    <link rel="stylesheet" href="css/splash.css">
+</head>
+<body>
+    <div class="app-shell">
+
+        <!-- Top Bar -->
+        <div class="top-bar">
+            <button class="hamburger" id="hamburger" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <span class="breadcrumb-text">Beranda</span>
+        </div>
+
+        <!-- Sidebar -->
+        <nav class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <span class="sidebar-title">SPK MOORA</span>
+            </div>
+            <div class="sidebar-nav">
+                <button class="sidebar-item active" data-page="landing">
+                    <span class="step-num">⌂</span>
+                    Beranda
+                </button>
+                <div class="sidebar-divider"></div>
+                <button class="sidebar-item" data-page="step1">
+                    <span class="step-num">1</span>
+                    Matriks Keputusan
+                </button>
+                <button class="sidebar-item" data-page="step2">
+                    <span class="step-num">2</span>
+                    Normalisasi
+                </button>
+                <button class="sidebar-item" data-page="step3">
+                    <span class="step-num">3</span>
+                    Matriks Terbobot
+                </button>
+                <button class="sidebar-item" data-page="step4">
+                    <span class="step-num">4</span>
+                    Optimasi Yi
+                </button>
+                <button class="sidebar-item" data-page="step5">
+                    <span class="step-num">5</span>
+                    Hasil Perankingan
+                </button>
+            </div>
+            <div class="sidebar-footer">
+                © 2025 Kelompok SPK
+            </div>
+        </nav>
+
+        <!-- Sidebar Overlay -->
+        <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+        <!-- Main Content -->
+        <main class="content">
+            <div class="content-inner" id="content"></div>
+        </main>
+
+        <!-- Toast -->
+        <div id="toast" class="toast"></div>
+
+    </div>
+
+    <!-- Scripts (load order matters) -->
+    <script src="js/splash.js"></script>
+    <script src="js/utils.js"></script>
+    <script src="js/moora-engine.js"></script>
+    <script src="js/data-store.js"></script>
+    <script src="js/menu.js"></script>
+    <script src="js/pages/landing.js"></script>
+    <script src="js/pages/step1.js"></script>
+    <script src="js/pages/step2.js"></script>
+    <script src="js/pages/step3.js"></script>
+    <script src="js/pages/step4.js"></script>
+    <script src="js/pages/step5.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
